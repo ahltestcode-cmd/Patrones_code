@@ -18,7 +18,7 @@ Cada Lab tiene su solución completa. Los documentos que forman parte de ella y 
 
 **Python.** Un ejemplo: `python m02_l01_01.py`. Los tests de un Lab: instala `pytest` (`python -m pip install pytest`) y ejecuta `python -m pytest -q` en su carpeta.
 
-**C#.** Los Labs traen su proyecto (`.csproj`, .NET 8): usa `dotnet run` y `dotnet test` como indica cada Lab. Los ejemplos de las lecciones son archivos sueltos: con el SDK de .NET 10 o posterior se ejecutan con `dotnet run m02_l01_01.cs`.
+**C#.** Los Labs traen su proyecto (`.csproj`, .NET 10): usa `dotnet run` y `dotnet test` como indica cada Lab. Los ejemplos de las lecciones son archivos sueltos: con el SDK de .NET 10 o posterior se ejecutan con `dotnet run m02_l01_01.cs`.
 
 ## Contenido
 
@@ -70,7 +70,7 @@ Cada Lab tiene su solución completa. Los documentos que forman parte de ella y 
 | l08 | Composite | [3 archivos](Python/m03_nivel_2_intermedio_estructurar/l08_composite) | [3 archivos](Csharp/m03_nivel_2_intermedio_estructurar/l08_composite) |
 | l09 | Comparativa: patrones que se parecen | [3 archivos](Python/m03_nivel_2_intermedio_estructurar/l09_comparativa_patrones_que_se) | [3 archivos](Csharp/m03_nivel_2_intermedio_estructurar/l09_comparativa_patrones_que_se) |
 | l10 | Lab: refactorizar con patrones estructurales y de comportamiento | [2 archivos](Python/m03_nivel_2_intermedio_estructurar/l10_lab_refactorizar_con_patrones) | [3 archivos](Csharp/m03_nivel_2_intermedio_estructurar/l10_lab_refactorizar_con_patrones) |
-| l11 | Proyecto del Nivel 2: editor de documentos extensible | [7 archivos](Python/m03_nivel_2_intermedio_estructurar/l11_proyecto_del_nivel_2_editor_de) | [8 archivos](Csharp/m03_nivel_2_intermedio_estructurar/l11_proyecto_del_nivel_2_editor_de) |
+| l11 | Proyecto del Nivel 2: editor de documentos extensible | [7 archivos](Python/m03_nivel_2_intermedio_estructurar/l11_proyecto_del_nivel_2_editor_de) | [10 archivos](Csharp/m03_nivel_2_intermedio_estructurar/l11_proyecto_del_nivel_2_editor_de) |
 
 ### Nivel 3 · Avanzado: casos especiales y combinaciones
 
@@ -85,7 +85,7 @@ Cada Lab tiene su solución completa. Los documentos que forman parte de ella y 
 | l07 | Iterator | [5 archivos](Python/m04_nivel_3_avanzado_casos/l07_iterator) | [5 archivos](Csharp/m04_nivel_3_avanzado_casos/l07_iterator) |
 | l08 | Prototype | [5 archivos](Python/m04_nivel_3_avanzado_casos/l08_prototype) | [5 archivos](Csharp/m04_nivel_3_avanzado_casos/l08_prototype) |
 | l09 | Combinar patrones | [3 archivos](Python/m04_nivel_3_avanzado_casos/l09_combinar_patrones) | [3 archivos](Csharp/m04_nivel_3_avanzado_casos/l09_combinar_patrones) |
-| l10 | Lab: resolver casos con patrones avanzados | [5 archivos](Python/m04_nivel_3_avanzado_casos/l10_lab_resolver_casos_con) | [6 archivos](Csharp/m04_nivel_3_avanzado_casos/l10_lab_resolver_casos_con) |
+| l10 | Lab: resolver casos con patrones avanzados | [5 archivos](Python/m04_nivel_3_avanzado_casos/l10_lab_resolver_casos_con) | [8 archivos](Csharp/m04_nivel_3_avanzado_casos/l10_lab_resolver_casos_con) |
 | l11 | Proyecto del Nivel 3: motor de reglas y flujos de trabajo | [10 archivos](Python/m04_nivel_3_avanzado_casos/l11_proyecto_del_nivel_3_motor_de) | [12 archivos](Csharp/m04_nivel_3_avanzado_casos/l11_proyecto_del_nivel_3_motor_de) |
 
 ### Nivel 4 · Hero: arquitectura, antipatrones y criterio
@@ -100,7 +100,7 @@ Cada Lab tiene su solución completa. Los documentos que forman parte de ella y 
 | l06 | CQRS | [4 archivos](Python/m05_nivel_4_hero_arquitectura/l06_cqrs) | [4 archivos](Csharp/m05_nivel_4_hero_arquitectura/l06_cqrs) |
 | l07 | Event Sourcing | [5 archivos](Python/m05_nivel_4_hero_arquitectura/l07_event_sourcing) | [5 archivos](Csharp/m05_nivel_4_hero_arquitectura/l07_event_sourcing) |
 | l08 | Microservicios | [3 archivos](Python/m05_nivel_4_hero_arquitectura/l08_microservicios) | [3 archivos](Csharp/m05_nivel_4_hero_arquitectura/l08_microservicios) |
-| l09 | Lab: de una capa única a una arquitectura desacoplada | [5 archivos](Python/m05_nivel_4_hero_arquitectura/l09_lab_de_una_capa_unica_a_una) | [6 archivos](Csharp/m05_nivel_4_hero_arquitectura/l09_lab_de_una_capa_unica_a_una) |
+| l09 | Lab: de una capa única a una arquitectura desacoplada | [5 archivos](Python/m05_nivel_4_hero_arquitectura/l09_lab_de_una_capa_unica_a_una) | [8 archivos](Csharp/m05_nivel_4_hero_arquitectura/l09_lab_de_una_capa_unica_a_una) |
 | l10 | Ejemplo: Repository + inyección de dependencias | [7 archivos](Python/m05_nivel_4_hero_arquitectura/l10_ejemplo_repository_inyeccion) | [7 archivos](Csharp/m05_nivel_4_hero_arquitectura/l10_ejemplo_repository_inyeccion) |
 | l11 | Antipatrones | [7 archivos](Python/m05_nivel_4_hero_arquitectura/l11_antipatrones) | [7 archivos](Csharp/m05_nivel_4_hero_arquitectura/l11_antipatrones) |
 | l12 | Refactorizar hacia patrones | [5 archivos](Python/m05_nivel_4_hero_arquitectura/l12_refactorizar_hacia_patrones) | [4 archivos](Csharp/m05_nivel_4_hero_arquitectura/l12_refactorizar_hacia_patrones) |
@@ -112,7 +112,7 @@ Cada Lab tiene su solución completa. Los documentos que forman parte de ella y 
 
 | N.º | Lección | Python | C# |
 |---|---|---|---|
-| l01 | Ejercicios por nivel | [7 archivos](Python/m06_ejercicios_proyecto_final_y/l01_ejercicios_por_nivel) | [8 archivos](Csharp/m06_ejercicios_proyecto_final_y/l01_ejercicios_por_nivel) |
+| l01 | Ejercicios por nivel | [8 archivos](Python/m06_ejercicios_proyecto_final_y/l01_ejercicios_por_nivel) | [10 archivos](Csharp/m06_ejercicios_proyecto_final_y/l01_ejercicios_por_nivel) |
 | l02 | Proyecto final: gestor de tareas | [9 archivos](Python/m06_ejercicios_proyecto_final_y/l02_proyecto_final_gestor_de) | [10 archivos](Csharp/m06_ejercicios_proyecto_final_y/l02_proyecto_final_gestor_de) |
 | l03 | Checklist de dominio | [1 archivo](Python/m06_ejercicios_proyecto_final_y/l03_checklist_de_dominio) | [1 archivo](Csharp/m06_ejercicios_proyecto_final_y/l03_checklist_de_dominio) |
 | l04 | Recursos recomendados | [1 archivo](Python/m06_ejercicios_proyecto_final_y/l04_recursos_recomendados) | [1 archivo](Csharp/m06_ejercicios_proyecto_final_y/l04_recursos_recomendados) |

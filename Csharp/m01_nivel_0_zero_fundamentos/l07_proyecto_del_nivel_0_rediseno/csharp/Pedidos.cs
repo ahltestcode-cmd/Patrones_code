@@ -56,20 +56,21 @@ public interface IMetodoPago
 
 public class PagoTarjeta : IMetodoPago
 {
-    public string Cobrar(decimal importe) => $"Cobrado con tarjeta: {importe:F2}";
+    public string Cobrar(decimal importe) => $"Cobrado con tarjeta: {importe.ToString("F2", System.Globalization.CultureInfo.InvariantCulture)}";
 }
 
 public class PagoEfectivo : IMetodoPago
 {
-    public string Cobrar(decimal importe) => $"Cobrado en efectivo: {importe:F2}";
+    public string Cobrar(decimal importe) => $"Cobrado en efectivo: {importe.ToString("F2", System.Globalization.CultureInfo.InvariantCulture)}";
 }
 
 public class GeneradorRecibo
 {
     public string Generar(Pedido pedido, decimal total)
     {
-        var filas = pedido.Lineas.Select(l => $"{l.Cantidad} x {l.Nombre}: {l.Importe:F2}").ToList();
-        filas.Add($"Total: {total:F2}");
+        var inv = System.Globalization.CultureInfo.InvariantCulture;
+        var filas = pedido.Lineas.Select(l => $"{l.Cantidad} x {l.Nombre}: {l.Importe.ToString("F2", inv)}").ToList();
+        filas.Add($"Total: {total.ToString("F2", inv)}");
         return string.Join("\n", filas);
     }
 }
