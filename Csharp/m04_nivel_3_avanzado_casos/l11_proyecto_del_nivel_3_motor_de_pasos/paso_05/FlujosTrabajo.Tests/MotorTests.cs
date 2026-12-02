@@ -1,0 +1,84 @@
+namespace FlujosTrabajo.Tests;
+
+public class MotorTests
+{
+    private static Motor Crear(decimal importe = 500, int pasos = 2)
+    {
+        var flujo = new Flujo("t");
+        for (var i = 0; i < pasos; i++)
+        {
+            flujo.Agregar(new PasoAutomatico($"P{i}", "x"));
+        }
+        var primera = new ReglaImportePositivo();
+        primera.Enlazar(new ReglaLimite(1000));
+        var motor = new Motor(flujo, primera);
+        motor.Iniciar(new Solicitud("Ana", importe));
+        return motor;
+    }
+
+    [Fact]
+    public void SolicitudInvalidaQuedaRechazadaConMotivo()
+    {
+        var motor = Crear(5000);
+        Assert.Equal("rechazada", motor.Solicitud!.Estado);
+        Assert.Contains("límite", motor.Solicitud.Motivo);
+    }
+
+    [Fact]
+    public void AvanzarHastaCompletar()
+    {
+        var motor = Crear();
+        Assert.Equal("en_curso", motor.Solicitud!.Estado);
+        motor.Avanzar();
+        Assert.Equal("en_curso", motor.Solicitud.Estado);
+        motor.Avanzar();
+        Assert.Equal("completada", motor.Solicitud.Estado);
+        Assert.Equal(2, motor.Registro.Count);
+    }
+
+    [Fact]
+    public void NoSeAvanzaSiEstaRechazada()
+    {
+        var motor = Crear(5000);
+        Assert.Throws<InvalidOperationException>(() => motor.Avanzar());
+    }
+
+    [Fact]
+    public void DeshacerRestauraEstadoYRegistro()
+    {
+        var motor = Crear();
+        var historial = new Historial(motor);
+        historial.Avanzar();
+        historial.Avanzar();
+        Assert.Equal("completada", motor.Solicitud!.Estado);
+        Assert.True(historial.Deshacer());
+        Assert.Equal("en_curso", motor.Solicitud.Estado);
+        Assert.Single(motor.Registro);
+    }
+
+    [Fact]
+    public void DeshacerVariosNivelesVuelveAlInicio()
+    {
+        var motor = Crear();
+        var historial = new Historial(motor);
+        historial.Avanzar();
+        historial.Avanzar();
+        historial.Deshacer();
+        historial.Deshacer();
+        Assert.Empty(motor.Registro);
+    }
+
+    [Fact]
+    public void DeshacerSinHistorialDevuelveFalso()
+    {
+        Assert.False(new Historial(Crear()).Deshacer());
+    }
+
+    [Fact]
+    public void AvanzarFallidoNoApilaFoto()
+    {
+        var historial = new Historial(Crear(5000));
+        Assert.Throws<InvalidOperationException>(() => historial.Avanzar());
+        Assert.False(historial.Deshacer());
+    }
+}
